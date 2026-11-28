@@ -1,3 +1,7 @@
+// GOBBLE & GO — a turkey escape game: Giblet runs 1000 m from the farmyard
+// through the barnyard and the kitchen to the forest gate, outrunning Farmer
+// Jed. render.js and world.js were rewritten from scratch for this entry;
+// main.ts itself is the kit starter, kept unchanged apart from this note.
 // A working turkey-run-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
